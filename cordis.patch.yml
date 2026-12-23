@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-migrate-portable
+      name: dsh-migrate-portable
+      config: {}
